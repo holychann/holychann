@@ -116,3 +116,22 @@ Google Colab
 -->
 
 </div>
+
+</br>
+
+## Projects
+
+### [HubSpace](https://hubspacekw.com) — 제출 여부 확인 서비스
+
+<a href="https://hubspacekw.com"><img src="https://github.com/user-attachments/assets/53bf9415-3eb7-4c36-b2f8-268ec62df47d" alt="HubSpace" width="640"></a>
+
+주최자가 명단(CSV)을 올리거나 Google Form을 만들면, 참여자가 본인 제출 여부를 조회하는 서비스입니다.
+
+`Spring Boot` `PostgreSQL` `DynamoDB` `Redis` `RabbitMQ` `Google Forms API`
+
+- Google Form 응답을 스케줄러 + RabbitMQ로 백그라운드 동기화하고, 커서와 행 잠금으로 중복 집계를 막음
+- 65만 행 명단 부하 테스트에서 기존 구현은 OOM -> 페이지 단위 조회, 캐시 크기 상한, 동시 적재 제한으로 512MiB 힙에서 정상 처리
+- Redis 장애 시 서킷 브레이커(Resilience4j)로 DB 조회로 우회
+- Blue-Green 무중단 배포와 이전 버전 호환 Flyway 마이그레이션
+
+[서비스 바로가기](https://hubspacekw.com), [Frontend repo](https://github.com/26-1-HubSpace-FE/26-1_HubSpace_FE)
