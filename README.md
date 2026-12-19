@@ -121,7 +121,7 @@ Google Colab
 
 ## Projects
 
-### [ListToFind](https://listtofind.com) — 제출 여부 확인 서비스
+### [ListToFind](https://listtofind.com) — 명단 조회 서비스
 
 <a href="https://listtofind.com"><img src="assets/listtofind.png" alt="ListToFind" width="640"></a>
 
@@ -134,4 +134,4 @@ Google Colab
 - Redis 장애 시 서킷 브레이커(Resilience4j)로 DB 조회로 우회
 - Blue-Green 무중단 배포와 이전 버전 호환 Flyway 마이그레이션
 
-[서비스 바로가기](https://listtofind.com), [Frontend repo](https://github.com/26-1-HubSpace-FE/26-1_HubSpace_FE)
+[서비스 바로가기](https://listtofind.com), [Frontend repo](https://github.com/holychann/HubSpace_FE)
