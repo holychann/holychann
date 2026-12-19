@@ -121,9 +121,9 @@ Google Colab
 
 ## Projects
 
-### [HubSpace](https://hubspacekw.com) — 제출 여부 확인 서비스
+### [ListToFind](https://listtofind.com) — 제출 여부 확인 서비스
 
-<a href="https://hubspacekw.com"><img src="https://github.com/user-attachments/assets/53bf9415-3eb7-4c36-b2f8-268ec62df47d" alt="HubSpace" width="640"></a>
+<a href="https://listtofind.com"><img src="assets/listtofind.png" alt="ListToFind" width="640"></a>
 
 주최자가 명단(CSV)을 올리거나 Google Form을 만들면, 참여자가 본인 제출 여부를 조회하는 서비스입니다.
 
@@ -134,4 +134,4 @@ Google Colab
 - Redis 장애 시 서킷 브레이커(Resilience4j)로 DB 조회로 우회
 - Blue-Green 무중단 배포와 이전 버전 호환 Flyway 마이그레이션
 
-[서비스 바로가기](https://hubspacekw.com), [Frontend repo](https://github.com/26-1-HubSpace-FE/26-1_HubSpace_FE)
+[서비스 바로가기](https://listtofind.com), [Frontend repo](https://github.com/26-1-HubSpace-FE/26-1_HubSpace_FE)
