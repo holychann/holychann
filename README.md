@@ -119,6 +119,13 @@ Google Colab
 
 </br>
 
+## Open source
+
+**[Orca](https://github.com/stablyai/orca)** contributor ([merged PRs](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aholychann+is%3Amerged))
+
+- Localized chat and stats durations that always showed English units ([#75292](https://github.com/stablyai/orca/pull/75292))
+- Fixed automations with non-Latin names showing as "auto-run-…" ([#75905](https://github.com/stablyai/orca/pull/75905))
+
 ## Projects
 
 ### [ListToFind](https://listtofind.com) — 명단 조회 서비스
