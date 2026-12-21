@@ -4,7 +4,7 @@
 
 <h2>Hey! Nice to see you</h2>
 
-<p><small>Welcom to my page!<br>I'm Daniel, Backend developer from :kr: <strong>Seoul</strong>, <strong>Korea</strong>, studying in the Department of Computer Science at <strong>Kwangwoon University.</strong></small></p>
+<p><small>Welcome to my page!<br>I'm Daniel, Backend developer from :kr: <strong>Seoul</strong>, <strong>Korea</strong>, studying in the Department of Computer Science at <strong>Kwangwoon University.</strong></small></p>
 
 <h3>Things I code with</h3>
 <!-- 뱃지 모음 https://github.com/Ileriayo/markdown-badges -->
@@ -48,7 +48,7 @@
 <h3>Where to find me</h3>
 <div>
   <a href="https://github.com/holychann"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/성찬-조-2ab728135/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://www.instagram.com/holy_molee_?igsh=OHBleno0c2F6djF5&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"></a> <a href="https://developer-holychan.tistory.com"><img src="https://img.shields.io/badge/Blog-B39DDB?style=for-the-badge&logo=blogger&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/성찬-조-2ab728135/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://www.instagram.com/holy_molee_?igsh=OHBleno0c2F6djF5&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"></a> <a href="https://blog.holychan.dev/"><img src="https://img.shields.io/badge/Blog-B39DDB?style=for-the-badge&logo=blogger&logoColor=white"></a>
 </div>
 <!-- 뱃지들
 JUnit5
@@ -123,8 +123,8 @@ Google Colab
 
 **[Orca](https://github.com/stablyai/orca)** contributor ([merged PRs](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aholychann+is%3Amerged))
 
-- Localized chat and stats durations that always showed English units ([#75292](https://github.com/stablyai/orca/pull/75292))
-- Fixed automations with non-Latin names showing as "auto-run-…" ([#75905](https://github.com/stablyai/orca/pull/75905))
+- 채팅과 통계의 시간이 항상 영어 단위로 나오던 문제를 고쳐 화면 언어를 따르게 함 ([#75292](https://github.com/stablyai/orca/pull/75292))
+- 한글 등 비라틴 문자로 지은 자동화 이름이 `auto-run-…`으로 보이던 버그 수정 ([#75905](https://github.com/stablyai/orca/pull/75905))
 
 ## Projects
 
